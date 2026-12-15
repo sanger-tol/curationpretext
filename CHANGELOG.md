@@ -40,7 +40,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Updated `CITATIONS.md` file
 - [#166](https://github.com/sanger-tol/curationpretext/pull/166) Updated the logos and workflow diagrams using latest nf-core (4.2.2) and nf-metro (3.3.0)
 - [#152](https://github.com/sanger-tol/curationpretext/issues/152) Added a Conda check to tell the user much earlier that Conda isn't currently supported
-- [](<>) Addition of `workflowhub` workflows for automatic submission to WorkflowHub
+- [#168](https://github.com/sanger-tol/curationpretext/pull/168) Addition of `workflowhub` workflows for automatic submission to WorkflowHub
 
 ### Paramters
 
