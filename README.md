@@ -1,4 +1,4 @@
-# ![sanger-tol/curationpretext](docs/images/curationpretext-light.png#gh-light-mode-only) ![sanger-tol/curationpretext](docs/images/curationpretext-dark.png#gh-dark-mode-only)
+# ![sanger-tol/curationpretext](docs/images/sanger-tol_curationpretext_logo_light.png#gh-light-mode-only) ![sanger-tol/curationpretext](docs/images/sanger-tol_curationpretext_logo_light.png#gh-dark-mode-only)
 
 [![GitHub Actions CI Status](https://github.com/sanger-tol/curationpretext/actions/workflows/nf-test.yml/badge.svg)](https://github.com/sanger-tol/curationpretext/actions/workflows/nf-test.yml)
 [![GitHub Actions Linting Status](https://github.com/sanger-tol/curationpretext/actions/workflows/linting.yml/badge.svg)](https://github.com/sanger-tol/curationpretext/actions/workflows/linting.yml)[![Cite with Zenodo](http://img.shields.io/badge/DOI-10.5281/zenodo.12773958-1073c8?labelColor=000000)](https://doi.org/10.5281/zenodo.12773958)
@@ -17,7 +17,7 @@
 
 This is intended as a supplementary pipeline for the [treeval](https://github.com/sanger-tol/treeval) project. This pipeline can be simply used to generate pretext maps, information on how to run this pipeline can be found in the [usage documentation](https://pipelines.tol.sanger.ac.uk/curationpretext/usage).
 
-![Workflow Diagram](./docs/images/CurationPretext-1.6.0.jpeg)
+![sanger-tol/curationpretext workflow diagram - light](docs/images/sanger-tol_curationpretext_light.svg#gh-light-mode-only) ![sanger-tol/curationpretext workflow diagram - dark](docs/images/sanger-tol_curationpretext_dark.svg#gh-dark-mode-only)
 
 The above image shows the use of this pipeline inside of the manual curation process and follows the below major steps.
 
