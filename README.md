@@ -1,4 +1,4 @@
-# ![sanger-tol/curationpretext](docs/images/sanger-tol_curationpretext_logo_light.png#gh-light-mode-only) ![sanger-tol/curationpretext](docs/images/sanger-tol_curationpretext_logo_light.png#gh-dark-mode-only)
+# ![sanger-tol/curationpretext](docs/images/sanger-tol_curationpretext_logo_light.png#gh-light-mode-only) ![sanger-tol/curationpretext](docs/images/sanger-tol_curationpretext_logo_dark.png#gh-dark-mode-only)
 
 [![GitHub Actions CI Status](https://github.com/sanger-tol/curationpretext/actions/workflows/nf-test.yml/badge.svg)](https://github.com/sanger-tol/curationpretext/actions/workflows/nf-test.yml)
 [![GitHub Actions Linting Status](https://github.com/sanger-tol/curationpretext/actions/workflows/linting.yml/badge.svg)](https://github.com/sanger-tol/curationpretext/actions/workflows/linting.yml)[![Cite with Zenodo](http://img.shields.io/badge/DOI-10.5281/zenodo.12773958-1073c8?labelColor=000000)](https://doi.org/10.5281/zenodo.12773958)
