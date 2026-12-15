@@ -12,14 +12,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## Added and Fixed
 
-- Update `nf-core` template to 4.2.2
-  - Note that the update to 4.1.0 removed the existing Teams and Slack notification functionality. If you were using this functionality, please configure the [nf-slack](https://github.com/seqeralabs/nf-slack) or [nf-teams](https://github.com/nvnieuwk/nf-teams) Nextflow plugins
+- [#165](https://github.com/sanger-tol/curationpretext/pull/165) Update `nf-core` template to 4.2.2
+  - [#163](https://github.com/sanger-tol/curationpretext/pull/163) Note that the update to 4.1.0 removed the existing Teams and Slack notification functionality. If you were using this functionality, please configure the [nf-slack](https://github.com/seqeralabs/nf-slack) or [nf-teams](https://github.com/nvnieuwk/nf-teams) Nextflow plugins
 - Updated `nf-schema` to `2.7.2` which is valid for nextflow `25.10.4`
   - This version allows us to use type casting on `params` values input from the cli now that nextflow cli inputs are treated only as strings
   - In light of this, the casting parameter has been set to `true`
   - More details can be found on the [nf-core blog](https://nf-co.re/blog/2026/parameter-types)
 - Moved from publishDir to Workflow outputs
-- Updated the `LONGREAD_COVERAGE` subworkflow to use `sanger-tol/nf-core-modules/read_coverage` alignments. The end user shouldn't notice any changes
+- [#154](https://github.com/sanger-tol/curationpretext/pull/154) Updated the `LONGREAD_COVERAGE` subworkflow to use `sanger-tol/nf-core-modules/read_coverage` alignments. The end user shouldn't notice any changes
 - Removed the `skip_tracks` parameter
 - Replace `skip_tracks` with a series of track specific parameters
   - `--run_{track_name}` + `--no_tracks`
@@ -38,7 +38,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   - This is controlled by the `--mapping_statistics` flag
 - Updated the `modules.config` to add the needed `--write-index` flag to `SAMTOOLS_MERGE` and `SAMTOOLS_MERGEDUP` and `-c` to `SAMTOOLS_INDEX` to generate a BAM index for flagstat input
 - Updated `CITATIONS.md` file
-- Updated the logos and workflow diagrams using latest nf-core (4.2.2) and nf-metro (3.3.0)
+- [#166](https://github.com/sanger-tol/curationpretext/pull/166) Updated the logos and workflow diagrams using latest nf-core (4.2.2) and nf-metro (3.3.0)
 - [#152](https://github.com/sanger-tol/curationpretext/issues/152) Added a Conda check to tell the user much earlier that Conda isn't currently supported
 
 ### Paramters
