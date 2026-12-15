@@ -72,6 +72,13 @@ workflow CURATIONPRETEXT {
     def ch_versions     = channel.empty()
 
     //
+    // LOGIC: AN EARLY CRASH
+    //
+    if (workflow.profile.tokenize(',').intersect(['conda', 'mamba']).size() >= 1) {
+        error "CURATIONPRETEXT does not support Conda due to the modules for FIND_TELOMERE and PRETEXTGRAPH. Please use Docker / Singularity instead.\nThis is planned to be fixed in a future update."
+    }
+
+    //
     // SUBWORKFLOW: UNZIP FASTA, UPPERCASE SEQUENCE,
     //              CLEAN HEADER (optional) AND GENERATE INDEX
     //
