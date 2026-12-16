@@ -13,9 +13,9 @@
 
 ## Introduction
 
-**sanger-tol/curationpretext** is a bioinformatics pipeline typically used in conjunction with [TreeVal](https://github.com/sanger-tol/treeval) to generate pretext maps (and optionally telomeric, gap, coverage, and repeat density plots which can be ingested into pretext) for the manual curation of high quality genomes.
+**sanger-tol/curationpretext** is a bioinformatics pipeline used to generate PreText maps, and associated accessory tracks, for the purpose of aiding the curation of genomic assemblies.
 
-This is intended as a supplementary pipeline for the [treeval](https://github.com/sanger-tol/treeval) project. This pipeline can be simply used to generate pretext maps, information on how to run this pipeline can be found in the [usage documentation](https://pipelines.tol.sanger.ac.uk/curationpretext/usage).
+This pipeline is a lighter subset of the larger [TreeVal](https://github.com/sanger-tol/treeval) pipeline, which also generates additional gene alignements and JBrowse2 compatible tracks. Information on how to run **curationpretext** can be found in the [usage documentation](https://pipelines.tol.sanger.ac.uk/curationpretext/usage).
 
 ![sanger-tol/curationpretext workflow diagram - light](docs/images/sanger-tol_curationpretext_light.svg#gh-light-mode-only) ![sanger-tol/curationpretext workflow diagram - dark](docs/images/sanger-tol_curationpretext_dark.svg#gh-dark-mode-only)
 
